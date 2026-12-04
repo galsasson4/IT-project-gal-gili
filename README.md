@@ -57,7 +57,7 @@ and add this line:
 
 Every run writes to `~/collect.log` (outside the project), so we can see what happened.
 
-**Checked on 4.12.2026:** cron ran every 2 hours at the right times - all the YouTube-only runs (0200, 0400, 0800, 1000, 1400, 1600, 2000, 2200 UTC) were saved. Most Apple runs (0000/0600/1200/1800) failed; see "What broke". **After the fix, checked on [DATE]:** [RESULT].
+**Checked on 4.12.2026:** cron ran every 2 hours at the right times - all the YouTube-only runs (0200, 0400, 0800, 1000, 1400, 1600, 2000, 2200 UTC) were saved. Most Apple runs (0000/0600/1200/1800) failed; see "What broke". **After the fix, checked on 4.12.2026:** we ran the new collect.sh by hand on the server at 14:25 UTC. The 1200 UTC Apple run was missing, so the script logged "Apple failed or is missing at 12 UTC, trying again now", got Apple on the first try and saved `raw/2026-12-04/1425.json` with both sources. (The cron run at 1400 UTC still used the old script, so it had no Apple.)
 
 ## Findings
 
