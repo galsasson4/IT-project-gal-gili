@@ -17,7 +17,7 @@ Our approved source is the music one: we compare the most popular music videos o
 
 The Apple URL redirects to another address, so it has to be downloaded with `curl -L` (follow redirects).
 
-Each run saves one file, `raw/YYYY-MM-DD/HHMM.json` (UTC), with both responses inside: `{"youtube": ..., "apple": ...}`. In runs where Apple isn't sampled, `apple` is `null`. The 4 manual samples we already have (18-21.11) include both.
+Each run saves one file, `raw/YYYY-MM-DD/HHMM.json` (UTC), with both responses inside: `{"youtube": ..., "apple": ...}`. In runs where Apple isn't sampled, `apple` is `null`. The Apple server often answers `504 Gateway Time-out`, so in Apple runs the script tries 3 times. If all 3 fail, the YouTube data is still saved, `apple` is `null`, and the file also has `"apple_error": "failed after 3 tries"` - so we can tell "Apple failed" apart from "Apple wasn't sampled". If Apple fails in its regular run, the next run (2 hours later, 02/08/14/20 UTC) tries Apple again. The 4 manual samples we already have (18-21.11) include both.
 
 ## 2. What we collect
 
@@ -104,5 +104,6 @@ We plan to collect for about 10 weeks (70 days).
 - Apple's `updated` field doesn't show when the chart really changed, so on the Apple side we only know the chart changed somewhere between two samples.
 - Not everything in YouTube's music category is a song (live shows, compilations), so some videos won't have a match on Apple.
 - The language check is simple and will get mixed or transliterated titles wrong.
+- Apple's server often answers `504 Gateway Time-out` (on 2-3.12 most Apple runs failed, before we added retries). So we will have fewer Apple samples than planned, and some gaps on the Apple side will be longer than 6 hours. Later we'll count how many Apple runs failed and put the real number here.
 - If a run fails we don't fill the gap, it stays missing.
 - We still need to check how the YouTube Developer Policies about storing API data apply to keeping raw files for the whole semester.

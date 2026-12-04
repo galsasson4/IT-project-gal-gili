@@ -1,2 +1,93 @@
-# Gili Barak, Gal Sasson
+# YouTube vs Apple Music in Israel
+
+Gili Barak, Gal Sasson
 https://github.com/galsasson4/IT-project-gal-gili
+
+## What we collect and why
+
+We want to see where new songs in Israel become hits first - on YouTube or on Apple Music - and how long it takes a song to show up on the other platform. We also want to check if Hebrew songs behave differently from English ones.
+
+Every 2 hours we save the most popular music videos on YouTube in Israel (30 videos, with views, likes and comments). Every 6 hours we also save the Apple Music top 100 chart in Israel. Nobody keeps the view counts or the order of these lists over time, so we collect them ourselves. More details in [SOURCE.md](SOURCE.md).
+
+## Schema
+
+Each sample is saved as `raw/YYYY-MM-DD/HHMM.json` (UTC) with both answers in it: `{"youtube": ..., "apple": ...}`. In runs where Apple isn't sampled, `apple` is `null`. If Apple was due but failed, the file also has `"apple_error": "failed after 3 tries"`.
+
+`data/dataset.csv` will have one row per video/song per sample: `snapshot_utc, source, rank, item_id, title, artist, artist_id, released, views, likes, comments, genre, language, song_key`. Every column and its units are explained in SOURCE.md.
+
+## How to run
+
+Needs `curl` and `jq`, and a free YouTube Data API key saved outside the project:
+
+```
+mkdir -p ~/.secrets && chmod 700 ~/.secrets
+nano ~/.secrets/youtube_key        # paste the key
+chmod 600 ~/.secrets/youtube_key
+```
+
+Collect one sample:
+
+```
+bin/collect.sh
+```
+
+The script moves to the project folder by itself (`cd "$(dirname "$0")/.."`), so cron can run it from anywhere.
+
+### On the course server
+
+Copy the project to the server (from our VM):
+
+```
+rsync -av ~/project/ <user>@194.153.101.137:~/project/
+```
+
+The API key is not part of the project, so it isn't copied with the project. Create the key file on the server the same way as above (it must never be in the repo).
+
+Set up cron to run the script every 2 hours:
+
+```
+EDITOR=nano crontab -e
+```
+
+and add this line:
+
+```
+0 */2 * * * /home/gili.barak/project/bin/collect.sh >> /home/gili.barak/collect.log 2>&1
+```
+
+Every run writes to `~/collect.log` (outside the project), so we can see what happened.
+
+**Checked on 4.12.2026:** cron ran every 2 hours at the right times - all the YouTube-only runs (0200, 0400, 0800, 1000, 1400, 1600, 2000, 2200 UTC) were saved. Most Apple runs (0000/0600/1200/1800) failed; see "What broke". **After the fix, checked on [DATE]:** [RESULT].
+
+## Findings
+
+None yet - automatic collection on the course server started on 1.12.2026.
+
+## What broke and how we handled it
+
+**7.11.2026 - fashion stores blocked us.** Our first idea was prices in online fashion stores (Shopify's `products.json`). Gymshark answered `403 Request blocked` and the others answered `rate_limited` or a normal web page instead of JSON. We didn't try to get around the blocking (that would break the rules about permission), and moved to music sources that are meant to be accessed automatically.
+
+**18.11.2026 - Apple Music returned something that wasn't JSON.** `jq` failed with "parse error: Invalid numeric literal". The Apple URL redirects to another address and `curl -s` doesn't follow redirects. Fix: `curl -sL`. We added `-L` to the collect script too.
+
+**18.11.2026 - YouTube answered PERMISSION_DENIED.** We saved the API key in `~/.youtube_key`, but the commands read it from `~/.secrets/youtube_key`. `cat` failed, so `KEY` was empty and the request went to YouTube without a key. Fix: moved the key to `~/.secrets/youtube_key` (`chmod 700` on the folder), and then the same key worked.
+
+**18.11.2026 - file name didn't match the download time.** In the first manual sample we downloaded the data, and only a few minutes later created the file, so the name (`1739`) didn't match when the data was really collected. Since the file wasn't committed yet, we deleted it and downloaded again so the name and the data have the same time. That's also why `collect.sh` reads the clock once and saves right after downloading.
+
+**YouTube returns 30 videos, not 50.** We ask for `maxResults=50`, but in all our samples the music list in Israel had 30 videos. We updated SOURCE.md and the size estimate.
+
+**1.12.2026 - ssh to the course server failed from our VM.** `ssh` stopped with "ksshaskpass: Unable to parse phrase" and "Host key verification failed". KDE on our VM sets `SSH_ASKPASS`, so ssh sent its yes/no question to a graphic program (ksshaskpass) that couldn't handle it. Fix: `unset SSH_ASKPASS SSH_ASKPASS_REQUIRE` (added to `~/.bashrc`), so ssh asks in the terminal.
+
+**1.12-4.12.2026 - most Apple samples were missing, and the log said nothing.** When we checked the server on 4.12, the files of exactly the Apple hours (0000/0600/1200/1800 UTC) were missing: on 3.12 all four of them, on 2.12 three of them. All the YouTube-only runs worked. The log had only "saved" lines, no errors.
+Diagnosis: we downloaded the Apple URL by hand on the server with `curl -sSL -w "%{http_code}"` and got `HTTP 504, 30.76s` - a "504 Gateway Time-out" page from Apple. Apple's server sometimes doesn't answer (we saw the same 504 once on 7.11). In the two Apple runs that did work, the data was fine.
+Why we lost the whole sample: `collect.sh` stops on any error (`set -e`), so when Apple failed, the YouTube data from the same run was thrown away too. And because we used `curl -s` (silent) and `jq -e` (prints nothing), the failure left no trace in the log.
+Fix (in collect.sh): Apple gets 3 tries, 30 seconds apart. If all 3 fail, the YouTube data is still saved, with `"apple": null` and `"apple_error": "failed after 3 tries"`, and the next run (2 hours later) tries Apple again. Every log line now starts with the UTC time, YouTube errors are printed (`curl -S`), and a failed Apple try is logged with its HTTP code (`WARNING: Apple try 1 failed (HTTP 504)`), so we can count the failures later. Why this fix: missing data is missing (we don't fill gaps), but there's no reason to lose good YouTube data because the other source failed, and retrying is enough when the failure is temporary. The samples that were lost before the fix stay missing.
+
+**4.12.2026 - the YouTube key could be seen by other users on the server (found before it caused a problem).** The key is part of the YouTube URL, and we passed the URL to curl as an argument. On a shared server, other users can see the full command line of running processes with `ps aux`, key included. Fix: the URL now goes to curl through its input (`curl -K - <<< "url = ..."`), so it never appears in the process list.
+
+**Time zone note.** The server runs on Israel time (UTC+2) and cron uses local time. With `0 */2 * * *` the runs fall on even UTC hours, so Apple is sampled at 00/06/12/18 UTC as planned. When daylight saving time starts in Israel (26.3.2027, UTC+3) the runs will move to odd UTC hours and Apple won't be sampled. Our collection is planned to end before that, so it won't affect our data. If we keep collecting after that, we'll change collect.sh to sample Apple when `UTC hour % 6 < 2`, which works for both even and odd hours.
+
+## What we would do differently
+
+- Check from the terminal that a source really answers `curl` before planning a whole project around it (we lost time on the fashion stores).
+- Check the time zone of the server before writing the cron line.
+- Start the automatic collection earlier - the manual samples were only once a day, so they can't show changes within a day.
