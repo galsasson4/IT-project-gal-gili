@@ -17,7 +17,7 @@ Our approved source is the music one: we compare the most popular music videos o
 
 The Apple URL redirects to another address, so it has to be downloaded with `curl -L` (follow redirects).
 
-Each run saves one file, `raw/YYYY-MM-DD/HHMM.json` (UTC), with both responses inside: `{"youtube": ..., "apple": ...}`. In runs where Apple isn't sampled, `apple` is `null`. The Apple server often answers `504 Gateway Time-out`, so in Apple runs the script tries 3 times. If all 3 fail, the YouTube data is still saved, `apple` is `null`, and the file also has `"apple_error": "failed after 3 tries"` - so we can tell "Apple failed" apart from "Apple wasn't sampled". If Apple fails in its regular run, the next run (2 hours later, 02/08/14/20 UTC) tries Apple again. The 4 manual samples we already have (18-21.11) include both.
+Each run saves one file, `raw/YYYY-MM-DD/HHMM.json` (UTC), with both responses inside: `{"youtube": ..., "apple": ...}`. In runs where Apple isn't sampled, `apple` is `null`. The Apple server often answers `504 Gateway Time-out`, so in Apple runs the script tries 3 times. If all 3 fail, the YouTube data is still saved, `apple` is `null`, and the file also has `"apple_error": "failed after 3 tries (HTTP 504)"` (or `"failed (HTTP 403)"` for errors curl does not retry) - so we can tell "Apple failed" apart from "Apple wasn't sampled". If Apple fails in its regular run, the next run (2 hours later, 02/08/14/20 UTC) tries Apple again. The 4 manual samples we already have (18-21.11) include both.
 
 ## 2. What we collect
 

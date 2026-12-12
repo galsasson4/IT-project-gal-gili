@@ -11,7 +11,7 @@ Every 2 hours we save the most popular music videos on YouTube in Israel (30 vid
 
 ## Schema
 
-Each sample is saved as `raw/YYYY-MM-DD/HHMM.json` (UTC) with both answers in it: `{"youtube": ..., "apple": ...}`. In runs where Apple isn't sampled, `apple` is `null`. If Apple was due but failed, the file also has `"apple_error": "failed after 3 tries"`.
+Each sample is saved as `raw/YYYY-MM-DD/HHMM.json` (UTC) with both answers in it: `{"youtube": ..., "apple": ...}`. In runs where Apple isn't sampled, `apple` is `null`. If Apple was due but failed, the file also has `"apple_error"` with the reason, e.g. `"failed after 3 tries (HTTP 504)"`, or `"failed (HTTP 403)"` for errors that curl does not retry.
 
 `data/dataset.csv` will have one row per video/song per sample: `snapshot_utc, source, rank, item_id, title, artist, artist_id, released, views, likes, comments, genre, language, song_key`. Every column and its units are explained in SOURCE.md.
 
@@ -32,6 +32,8 @@ bin/collect.sh
 ```
 
 The script moves to the project folder by itself (`cd "$(dirname "$0")/.."`), so cron can run it from anywhere.
+
+Every download runs with `--retry 2 --retry-delay 30` (up to 3 tries, only for temporary errors like a timeout, 429 or 504), `--max-time 60` (so a stuck download doesn't hang the script), and a `--user-agent` with our names, emails and the repo link, so the server's admins know who we are. Each answer must have HTTP code 200 and pass a check with `jq` (not empty, the expected fields are there). The files are downloaded to a temp folder outside `raw/`, and the sample is moved into `raw/` with `mv` only after all checks pass.
 
 ### On the course server
 
@@ -80,7 +82,7 @@ None yet - automatic collection on the course server started on 1.12.2026.
 **1.12-4.12.2026 - most Apple samples were missing, and the log said nothing.** When we checked the server on 4.12, the files of exactly the Apple hours (0000/0600/1200/1800 UTC) were missing: on 3.12 all four of them, on 2.12 three of them. All the YouTube-only runs worked. The log had only "saved" lines, no errors.
 Diagnosis: we downloaded the Apple URL by hand on the server with `curl -sSL -w "%{http_code}"` and got `HTTP 504, 30.76s` - a "504 Gateway Time-out" page from Apple. Apple's server sometimes doesn't answer (we saw the same 504 once on 7.11). In the two Apple runs that did work, the data was fine.
 Why we lost the whole sample: `collect.sh` stops on any error (`set -e`), so when Apple failed, the YouTube data from the same run was thrown away too. And because we used `curl -s` (silent) and `jq -e` (prints nothing), the failure left no trace in the log.
-Fix (in collect.sh): Apple gets 3 tries, 30 seconds apart. If all 3 fail, the YouTube data is still saved, with `"apple": null` and `"apple_error": "failed after 3 tries"`, and the next run (2 hours later) tries Apple again. Every log line now starts with the UTC time, YouTube errors are printed (`curl -S`), and a failed Apple try is logged with its HTTP code (`WARNING: Apple try 1 failed (HTTP 504)`), so we can count the failures later. Why this fix: missing data is missing (we don't fill gaps), but there's no reason to lose good YouTube data because the other source failed, and retrying is enough when the failure is temporary. The samples that were lost before the fix stay missing.
+Fix (in collect.sh): Apple gets 3 tries, 30 seconds apart. If all 3 fail, the YouTube data is still saved, with `"apple": null` and `"apple_error"` with the reason, e.g. `"failed after 3 tries (HTTP 504)"`, or `"failed (HTTP 403)"` for errors that curl does not retry, and the next run (2 hours later) tries Apple again. Every log line now starts with the UTC time, YouTube errors are printed (`curl -S`), and a failed Apple try is logged with its HTTP code (`WARNING: Apple try 1 failed (HTTP 504)`), so we can count the failures later. Why this fix: missing data is missing (we don't fill gaps), but there's no reason to lose good YouTube data because the other source failed, and retrying is enough when the failure is temporary. The samples that were lost before the fix stay missing.
 
 **4.12.2026 - the YouTube key could be seen by other users on the server (found before it caused a problem).** The key is part of the YouTube URL, and we passed the URL to curl as an argument. On a shared server, other users can see the full command line of running processes with `ps aux`, key included. Fix: the URL now goes to curl through its input (`curl -K - <<< "url = ..."`), so it never appears in the process list.
 

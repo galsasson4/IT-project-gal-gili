@@ -68,4 +68,4 @@ Prompts (Gal):
   new script to the course server with rsync, checked that it's executable
   there, and checked the log after the next cron run. Updated README and
   SOURCE (the new `apple_error` text with the HTTP code). Used Claude to
-  review the script.
+  review the script (the 504 test was run by Claude). Copied the samples collected on the server since 1.12 into the repo with rsync.
