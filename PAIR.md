@@ -69,3 +69,6 @@ Prompts (Gal):
   there, and checked the log after the next cron run. Updated README and
   SOURCE (the new `apple_error` text with the HTTP code). Used Claude to
   review the script (the 504 test was run by Claude). Copied the samples collected on the server since 1.12 into the repo with rsync.
+
+  #Ai use in week 7: We used Claude (AI) initial prompt:
+  "יש לי סקריפט bash שרץ על שרת עם cron ומוריד JSON עם curl. אני רוצה לשפר את העמידות שלו עם ניסיונות חוזרים עם השהייה ביניהם, זמן ריצה מקסימלי, user agent, וקבלת הקובץ רק אם התקבל HTTP 200 והוא עבר בדיקת פורמט מחוץ ל-raw/. תסביר לי קודם את הרעיון של כל תנאי ותן לי לנסות לכתוב את זה בעצמי."
