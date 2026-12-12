@@ -3,33 +3,6 @@
 Gili Barak, Gal Sasson
 
 ## Week 2 - Project setup and source ideas
-- **Gili:** thought of project ideas and co wrote the README.md
-- **Gal:** created the GitHub repo and README.md
-
-## Week 3 - Source approval, manual samples, schema
-- **Gili:** 
-- **Gal:** [...]
-
-## Week 4 - First try with cron
-- **Gili:** [...]
-- **Gal:** [...]
-
-## Week 5 - collect.sh (exercise 4)
-- **Gili:** [e.g. wrote the first version of bin/collect.sh, ran it with the
-  real API key, committed and pushed it with the first automatic sample]
-- **Gal:** [e.g. reviewed the script against the contract with Claude (AI) and
-  suggested fixes: curl timeout, no overwrite in raw/, one date call,
-  checks that YouTube and Apple really returned data]
-
-### AI use in week 5
-We used Claude (AI) to review collect.sh against the project contract and
-find edge cases. We decided on the sampling schedule ourselves, tested the
-script, and we both understand every line.
-Prompts (Gal):# Pair work
-
-Gili Barak, Gal Sasson
-
-## Week 2 - Project setup and source ideas
 - **Gal:** Created the GitHub repo (IT-project-gal-gili) and the first
   README.md, and added Gili as a collaborator. Looked into the YouTube Data
   API as a possible source: what it returns for most popular videos and
@@ -41,14 +14,14 @@ Gili Barak, Gal Sasson
   and wrote the proposal.
 
 ## Week 3 - Source approval, manual samples, schema
-- **Together** wrote the final project idea 
+- **Together** wrote the final project idea
 
 ## Week 4 - First try with cron
-- **Gili:** co created the commit and took 3 days of samples 
-- **Gal:**  co created the commit and took 2 days of samples 
+- **Gili:** co created the commit and took 3 days of samples
+- **Gal:** co created the commit and took 2 days of samples
 
 ## Week 5 - collect.sh (exercise 4)
-- **Gili:**  wrote the first version of bin/collect.sh, ran it with the
+- **Gili:** wrote the first version of bin/collect.sh, ran it with the
   real API key, committed and pushed it with the first automatic sample
 - **Gal:** reviewed the script against the contract with Claude (AI) and
   suggested fixes: curl timeout, no overwrite in raw/, one date call,
@@ -61,3 +34,38 @@ script, and we both understand every line.
 Prompts (Gal):
 > "זה הקולקט שיצרנו מה אתה היית משאיר או משנה" (what would you keep or change in our collect.sh)
 > "זה המתוקן לפי מה ששלחת נקודות לשימור ושיפור" (this is the fixed version, what to keep and improve)
+
+## Week 6 - Moving to the course server (exercise 5)
+- **Gili:** copied the project to the course server with rsync, created the
+  API key file there (`chmod 600`), and set up the cron line to run
+  `collect.sh` every 2 hours. Fixed ssh from our VM (`ksshaskpass` /
+  `SSH_ASKPASS`). Checked the server on 4.12 and found that most Apple samples
+  were missing; diagnosed it by downloading the Apple URL by hand on the
+  server (`HTTP 504`, 30.76s) and found why the YouTube data was lost too
+  (`set -e`) and why the log was empty (`curl -s`). Fixed `collect.sh`: Apple
+  retries, keeping YouTube when Apple fails (`apple_error`), logging HTTP
+  codes, and passing the URL to curl with `-K -` so the key doesn't show in
+  `ps`. Deployed the fix to the server and documented everything in README
+  ("What broke", time zone note). Used Claude to help diagnose and write the fix.
+- **Gal:** reviewed Gili's `collect.sh`, README and SOURCE. Suggested hiding
+  the YouTube key from `ps` on the shared server, trying Apple again in the
+  next run when it fails, adding the 504 to the limitations in SOURCE, and
+  adding the rsync command and the key setup on the server to README. Used
+  Claude to review the files.
+
+## Week 7 - A more robust collect.sh (exercise 6)
+- **Gal:** updated `collect.sh`. Every curl now runs with `--retry 2
+  --retry-delay 30`, `--max-time 60` and a `--user-agent` with our names,
+  emails and the repo link. The script checks that the HTTP code is 200 and
+  that the JSON is valid (not empty, the expected fields are there) in a temp
+  folder outside `raw/`, and only then moves the sample into `raw/` with `mv`.
+  Replaced our manual Apple retry loop with curl's `--retry`. Tested the
+  script with a fake curl (Apple 200/504/403/HTML, YouTube 200/403/empty/no
+  answer, the retry in the next run, no overwrite). Committed and pushed it.
+  Used Claude to help write and test the script.
+- **Gili:** reviewed Gal's script and tested curl's retry against a server
+  that returns 504 (3 tries, one HTTP code, no duplicate file). Deployed the
+  new script to the course server with rsync, checked that it's executable
+  there, and checked the log after the next cron run. Updated README and
+  SOURCE (the new `apple_error` text with the HTTP code). Used Claude to
+  review the script.
