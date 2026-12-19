@@ -1,0 +1,455 @@
+{
+  "youtube": {
+    "items": [
+      {
+        "id": "-ODFniY90tI",
+        "snippet": {
+          "publishedAt": "2026-12-01T10:00:31Z",
+          "channelId": "UCt927ZDEsYMJL_8PXqMiVhg",
+          "title": "עדן בן זקן - מישהו שיראה אותי באמת (Prod. By Bleu)",
+          "channelTitle": "עדן בן זקן - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1360648",
+          "likeCount": "5368",
+          "commentCount": "169"
+        }
+      },
+      {
+        "id": "3Fy9RIhNavg",
+        "snippet": {
+          "publishedAt": "2026-12-01T10:00:40Z",
+          "channelId": "UCt927ZDEsYMJL_8PXqMiVhg",
+          "title": "עדן בן זקן - טומי (Prod. By Maor Shitrit)",
+          "channelTitle": "עדן בן זקן - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1314774",
+          "likeCount": "4407",
+          "commentCount": "227"
+        }
+      },
+      {
+        "id": "0UbE516M6C8",
+        "snippet": {
+          "publishedAt": "2026-12-01T10:00:09Z",
+          "channelId": "UCt927ZDEsYMJL_8PXqMiVhg",
+          "title": "עדן בן זקן - סדום (Prod. By Penn)",
+          "channelTitle": "עדן בן זקן - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1317232",
+          "likeCount": "5270",
+          "commentCount": "305"
+        }
+      },
+      {
+        "id": "1TAuiaxqJTY",
+        "snippet": {
+          "publishedAt": "2026-11-17T10:00:10Z",
+          "channelId": "UC7MPaE3UzABzKSrLSRW3H4g",
+          "title": "אופק אדנק - קומראן (Prod. By 1Family)",
+          "channelTitle": "אופק אדנק Ofek Adanek"
+        },
+        "statistics": {
+          "viewCount": "4112368",
+          "likeCount": "13223",
+          "commentCount": "644"
+        }
+      },
+      {
+        "id": "2epkZXzWpGU",
+        "snippet": {
+          "publishedAt": "2026-12-13T08:00:19Z",
+          "channelId": "UCehDC9d0itf_4Ylpknlh8iA",
+          "title": "ששון איפרם שאולוב - סטלות (Prod. By Benno)",
+          "channelTitle": "ששון איפרם שאולוב",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "328509",
+          "likeCount": "3625",
+          "commentCount": "213"
+        }
+      },
+      {
+        "id": "X3oq4z85tfA",
+        "snippet": {
+          "publishedAt": "2026-12-09T08:00:11Z",
+          "channelId": "UCWBO6JcrL1q5oz-AgtPViyA",
+          "title": "בן צור - גנגסטרית של החיים (Prod. By Omri Dehan‎ x Eliran Eliyahu x Dean)",
+          "channelTitle": "בן צור הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "292553",
+          "likeCount": "2300",
+          "commentCount": "83"
+        }
+      },
+      {
+        "id": "R-xJ5N9-DCo",
+        "snippet": {
+          "publishedAt": "2026-11-30T10:00:04Z",
+          "channelId": "UC77CkT9Ck-Pi79o70J9C3Lg",
+          "title": "רואי אדם - אמאלה (Prod. By Netanel Sasson)",
+          "channelTitle": "רואי אדם - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1064516",
+          "likeCount": "4116",
+          "commentCount": "365"
+        }
+      },
+      {
+        "id": "2p33q9pakYc",
+        "snippet": {
+          "publishedAt": "2026-12-14T11:30:04Z",
+          "channelId": "UCDW_GL5_g0u1aHw5ogfWy5A",
+          "title": "נדב חנציס - לילה לבן (Prod By. Penn x Jonno)",
+          "channelTitle": "Nadav Hanzis",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "207860",
+          "likeCount": "2822",
+          "commentCount": "157"
+        }
+      },
+      {
+        "id": "l2ZTcheZShs",
+        "snippet": {
+          "publishedAt": "2026-12-09T08:00:17Z",
+          "channelId": "UCWBO6JcrL1q5oz-AgtPViyA",
+          "title": "‏בן צור - ⁦148 BPM⁩ ⁦(Prod. By Omri Dehan x Eliran Eliyahu)⁩‏",
+          "channelTitle": "בן צור הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "265990",
+          "likeCount": "2914",
+          "commentCount": "227"
+        }
+      },
+      {
+        "id": "bcdtTp8KXDY",
+        "snippet": {
+          "publishedAt": "2026-12-09T08:00:23Z",
+          "channelId": "UCWBO6JcrL1q5oz-AgtPViyA",
+          "title": "בן צור & אודיה - בא לי הביתה(רחל אמנו)(לאה אמנו) (Prod. By Matan Dror)",
+          "channelTitle": "בן צור הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "253589",
+          "likeCount": "2030",
+          "commentCount": "90"
+        }
+      },
+      {
+        "id": "QzSXQzTUOTE",
+        "snippet": {
+          "publishedAt": "2026-11-22T06:00:38Z",
+          "channelId": "UCUxcWrpbGolY3w-rmryOl6g",
+          "title": "מחרוזת שירי חנוכה לילדים |  על הניסים |  חוגגים מסיבת חנוכה בגן | עפרה ועידן ילד מוזיקה",
+          "channelTitle": "ילד מוזיקה - עפרה ועידן עינב",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1156799",
+          "likeCount": "597",
+          "commentCount": "0"
+        }
+      },
+      {
+        "id": "DamDPi8OW8c",
+        "snippet": {
+          "publishedAt": "2026-12-08T13:29:57Z",
+          "channelId": "UCqwksirKYsda-w1mGWBtPVg",
+          "title": "מור - מטריקס (מתוך מנורה לייב 360)",
+          "channelTitle": "מור - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "253494",
+          "likeCount": "1849",
+          "commentCount": "102"
+        }
+      },
+      {
+        "id": "s0iDvn2dhbM",
+        "snippet": {
+          "publishedAt": "2026-12-02T14:00:06Z",
+          "channelId": "UC3uOwAgmquYz0bPNcvXILzg",
+          "title": "Adam - Yemken (Official Music Video) | آدم - يمكن",
+          "channelTitle": "Adam | آدم",
+          "defaultAudioLanguage": "ar"
+        },
+        "statistics": {
+          "viewCount": "11948446",
+          "likeCount": "63090",
+          "commentCount": "2039"
+        }
+      },
+      {
+        "id": "PQ2RDiyyeYE",
+        "snippet": {
+          "publishedAt": "2026-12-14T11:30:08Z",
+          "channelId": "UCDW_GL5_g0u1aHw5ogfWy5A",
+          "title": "נדב חנציס - כבר לא כזה (Prod. By Penn)",
+          "channelTitle": "Nadav Hanzis",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "85019",
+          "likeCount": "1134",
+          "commentCount": "61"
+        }
+      },
+      {
+        "id": "FdaEf0oQjvc",
+        "snippet": {
+          "publishedAt": "2026-12-08T08:00:06Z",
+          "channelId": "UCPRhKjJ_3RjO9DgZyM5AwxQ",
+          "title": "בר צברי - פוקר | Bar Tzabary - Poker",
+          "channelTitle": "BarTzabaryOfficial",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "193083",
+          "likeCount": "1530",
+          "commentCount": "99"
+        }
+      },
+      {
+        "id": "gVFncBcuPDg",
+        "snippet": {
+          "publishedAt": "2026-11-26T14:58:19Z",
+          "channelId": "UCKw5dh0Q1Y_SvsW4nXnLjcg",
+          "title": "איתי לוי - 08 (מנורה לייב)",
+          "channelTitle": "איתי לוי - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "916495",
+          "likeCount": "876",
+          "commentCount": "36"
+        }
+      },
+      {
+        "id": "SzvDivWP5y0",
+        "snippet": {
+          "publishedAt": "2026-12-10T10:02:47Z",
+          "channelId": "UCKw5dh0Q1Y_SvsW4nXnLjcg",
+          "title": "איתי לוי - מחרוזת קעקוע על הלב (מנורה לייב 2026)",
+          "channelTitle": "איתי לוי - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "411120",
+          "likeCount": "879",
+          "commentCount": "49"
+        }
+      },
+      {
+        "id": "8N-ggF6RVLs",
+        "snippet": {
+          "publishedAt": "2026-12-02T15:00:09Z",
+          "channelId": "UCO4AjeljgqgiowEf2yfvYHg",
+          "title": "Nassif Zeytoun - Hawdi Ouyoun [Official Music Video] (2026) / ناصيف زيتون - هودي عيون",
+          "channelTitle": "Nassif Zeytoun",
+          "defaultAudioLanguage": "ar"
+        },
+        "statistics": {
+          "viewCount": "5278004",
+          "likeCount": "31759",
+          "commentCount": "1337"
+        }
+      },
+      {
+        "id": "SKFcAbSsjXg",
+        "snippet": {
+          "publishedAt": "2026-12-14T11:30:06Z",
+          "channelId": "UCDW_GL5_g0u1aHw5ogfWy5A",
+          "title": "נדב חנציס - את על הלב שלי (Prod. By NURI)",
+          "channelTitle": "Nadav Hanzis",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "74817",
+          "likeCount": "1163",
+          "commentCount": "78"
+        }
+      },
+      {
+        "id": "nkIjjFjb_Jk",
+        "snippet": {
+          "publishedAt": "2026-12-14T11:30:11Z",
+          "channelId": "UCDW_GL5_g0u1aHw5ogfWy5A",
+          "title": "נדב חנציס - קצת יותר (Prod. By NURI)",
+          "channelTitle": "Nadav Hanzis",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "60719",
+          "likeCount": "1010",
+          "commentCount": "51"
+        }
+      },
+      {
+        "id": "ctpuk_Bo7cI",
+        "snippet": {
+          "publishedAt": "2026-12-08T10:00:08Z",
+          "channelId": "UCu3EnsblzJsaLa5cqNxRqeQ",
+          "title": "אלייצור - כל עוד הנר דולק (רבי ישראל מסלנט) | (Prod. by Eli Keshet) ElayZur - Kol Od Haner Dolek",
+          "channelTitle": "אלייצור - הערוץ הרשמי",
+          "defaultAudioLanguage": "ru"
+        },
+        "statistics": {
+          "viewCount": "196385",
+          "likeCount": "3086",
+          "commentCount": "260"
+        }
+      },
+      {
+        "id": "HZOl-xRTTrE",
+        "snippet": {
+          "publishedAt": "2026-11-19T10:00:05Z",
+          "channelId": "UC0m-czKbg-tL7J61RDdU1rg",
+          "title": "שרית חדד ושריף - שלום חבר LIVE פארק הירקון 2026",
+          "channelTitle": "SaritHadadOfficial",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1116730",
+          "likeCount": "4928",
+          "commentCount": "194"
+        }
+      },
+      {
+        "id": "5QsDGy6DY8A",
+        "snippet": {
+          "publishedAt": "2026-12-10T09:57:17Z",
+          "channelId": "UCfD6yvwhKhDXccuFQYLtXxA",
+          "title": "מוטי טקה - ארבע בבוקר",
+          "channelTitle": "‫מוטי טקה הערוץ הרשמי (הערוץ הרשמי)‬‎",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "105449",
+          "likeCount": "1304",
+          "commentCount": "151"
+        }
+      },
+      {
+        "id": "0Jtna4mum-M",
+        "snippet": {
+          "publishedAt": "2026-11-26T14:58:16Z",
+          "channelId": "UCKw5dh0Q1Y_SvsW4nXnLjcg",
+          "title": "איתי לוי - 05 (מנורה לייב)",
+          "channelTitle": "איתי לוי - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "611348",
+          "likeCount": "895",
+          "commentCount": "74"
+        }
+      },
+      {
+        "id": "_92-JGKzMxw",
+        "snippet": {
+          "publishedAt": "2026-12-08T08:01:25Z",
+          "channelId": "UCDM73XycezlUMUWdCdFm0Yw",
+          "title": "שחר סאול - סוד (Prod. by Benno)",
+          "channelTitle": "שחר סאול - העמוד הרשמי Shahar Saul",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "116035",
+          "likeCount": "1300",
+          "commentCount": "108"
+        }
+      },
+      {
+        "id": "JXfZ1qN8vHA",
+        "snippet": {
+          "publishedAt": "2026-12-05T17:00:13Z",
+          "channelId": "UCwrcVslt0mp9iMj23y92bxg",
+          "title": "פסטי חנוכה 2027 מאוריקו x אבישי אשל",
+          "channelTitle": "אבישי אשל | Avishai Eshel",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "174530",
+          "likeCount": "2007",
+          "commentCount": "403"
+        }
+      },
+      {
+        "id": "j6sojvPKfgU",
+        "snippet": {
+          "publishedAt": "2026-12-13T08:00:29Z",
+          "channelId": "UC8LOnmjkFFYKrAh8peh2QTA",
+          "title": "אבי אבורומי - מישהי כמוך (Prod. By Nuri)",
+          "channelTitle": "Avi Aburomi",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "91021",
+          "likeCount": "1502",
+          "commentCount": "362"
+        }
+      },
+      {
+        "id": "irqKywxr3Fk",
+        "snippet": {
+          "publishedAt": "2026-11-17T10:00:42Z",
+          "channelId": "UCGrvGtvd4J59nvtaw3GJaNA",
+          "title": "יאנג בוטה & אגם בוחבוט - שחור לבן + עברו חודשיים (לייב מנורה)",
+          "channelTitle": "Young Buta | יאנג בוטה"
+        },
+        "statistics": {
+          "viewCount": "787840",
+          "likeCount": "2563",
+          "commentCount": "107"
+        }
+      },
+      {
+        "id": "LtVYEAYLUUY",
+        "snippet": {
+          "publishedAt": "2026-12-03T08:03:57Z",
+          "channelId": "UCb2w826w2GmMdZBqh8T0wQw",
+          "title": "עקיבא - אני מאמין | Akiva - Ani Ma'amin",
+          "channelTitle": "עקיבא - Akiva",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "152612",
+          "likeCount": "1589",
+          "commentCount": "89"
+        }
+      },
+      {
+        "id": "CVl6-wVrv-g",
+        "snippet": {
+          "publishedAt": "2026-11-19T12:01:35Z",
+          "channelId": "UCu4uBQqHxWidxWITvvcPU3g",
+          "title": "סולסטארס 2026 - צ'אמפ 🏆 (שיר הנושא הרשמי)",
+          "channelTitle": "סולטיז",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1299444",
+          "likeCount": "7422",
+          "commentCount": "757"
+        }
+      }
+    ]
+  },
+  "apple": null
+}
