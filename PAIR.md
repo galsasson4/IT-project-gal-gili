@@ -72,3 +72,15 @@ Prompts (Gal):
 
   #Ai use in week 7: We used Claude (AI) initial prompt:
   "יש לי סקריפט bash שרץ על שרת עם cron ומוריד JSON עם curl. אני רוצה לשפר את העמידות שלו עם ניסיונות חוזרים עם השהייה ביניהם, זמן ריצה מקסימלי, user agent, וקבלת הקובץ רק אם התקבל HTTP 200 והוא עבר בדיקת פורמט מחוץ ל-raw/. תסביר לי קודם את הרעיון של כל תנאי ותן לי לנסות לכתוב את זה בעצמי."
+## Week 8 - normalise.sh and gaps.sh (exercise 7)
+- **Gal:** wrote `bin/normalise.sh` (all raw/ samples -> data/dataset.csv by
+  the schema in SOURCE.md, with jq and sort) and `bin/gaps.sh` (lists the
+  missing cron runs and missing Apple samples). Found and fixed a bug where
+  jq's `index()` counted bytes instead of letters, so Hebrew song names were
+  cut wrong ("מטריקס" -> "יקס"). Committed and pushed both scripts, each in
+  its own commit. Used Claude to help write and test them.
+- **Gili:** reviewed both scripts and had Claude test them on test data
+  (missing hour, failed Apple with a retry, broken file). Downloaded the
+  server samples with rsync, ran the scripts on all our data, pushed raw/ and
+  data/dataset.csv, and updated README (how to run, the gaps found) and
+  SOURCE (song_key details, why CSV).
