@@ -35,6 +35,8 @@ The script moves to the project folder by itself (`cd "$(dirname "$0")/.."`), so
 
 Every download runs with `--retry 2 --retry-delay 30` (up to 3 tries, only for temporary errors like a timeout, 429 or 504), `--max-time 60` (so a stuck download doesn't hang the script), and a `--user-agent` with our names, emails and the repo link, so the server's admins know who we are. Each answer must have HTTP code 200 and pass a check with `jq` (not empty, the expected fields are there). The files are downloaded to a temp folder outside `raw/`, and the sample is moved into `raw/` with `mv` only after all checks pass.
 
+Build the table from all the samples (deletes and rebuilds `data/dataset.csv`, so running it twice gives the same file): `bin/normalise.sh`. List the missing samples (every even UTC hour since the server started on 1.12.2026, and the missing Apple samples): `bin/gaps.sh`.
+
 ### On the course server
 
 Copy the project to the server (from our VM):
@@ -88,6 +90,14 @@ Fix (in collect.sh): Apple gets 3 tries, 30 seconds apart. If all 3 fail, the Yo
 
 **Time zone note.** The server runs on Israel time (UTC+2) and cron uses local time. With `0 */2 * * *` the runs fall on even UTC hours, so Apple is sampled at 00/06/12/18 UTC as planned. When daylight saving time starts in Israel (26.3.2027, UTC+3) the runs will move to odd UTC hours and Apple won't be sampled. Our collection is planned to end before that, so it won't affect our data. If we keep collecting after that, we'll change collect.sh to sample Apple when `UTC hour % 6 < 2`, which works for both even and odd hours.
 
+
+**19.12.2026 - What gaps.sh found.** We ran `bin/gaps.sh` on all the samples from 1.12 to 19.12. On 1-4.12 whole samples are missing at almost every Apple hour (00/06/12/18 UTC). This is the Apple 504 problem above, from before the fix on 4.12. 1.12 16:00 is also missing (the first day of cron, we don't know why). After the fix there are only two gaps, both explained below. The missing samples stay missing (we don't fill gaps).
+
+**6.12.2026 - Apple failed in both tries.** gaps.sh shows Apple missing at 12:00. In the log: 3 tries at 12:00 (HTTP 504, 504, 502) and 3 more at 14:00 (504, 502, 504). Both runs saved the YouTube data with `apple_error`, so this is exactly what the fix from 4.12 should do. Apple was just down for more than 2 hours.
+
+**9.12.2026 - YouTube failed once.** gaps.sh listed `raw/2026-12-09/1000.json` as missing. In the log: `2026-12-09T10:00:21Z ERROR: YouTube download failed, nothing saved`, and the runs at 08:00 and 12:00 were fine, so it was probably a temporary error. At that time the script tried YouTube only once. Since 12.12 every curl runs with `--retry 2 --retry-delay 30`, so an error like this now gets 2 more tries.
+
+**19.12.2026 - Hebrew song names were cut in the wrong place.** In the first version of normalise.sh, the song_key of "מטריקס" came out as "יקס". We used jq's `index(" - ")` to find the dash between the artist and the song, but jq counts the position in bytes, and a Hebrew letter is 2 bytes in UTF-8, so the cut was too far to the right. Fix: find the dash with a regex (`sub("^.*?\\s[-–]\\s"; "")`), which works by letters. We found it by checking that the same song gets the same song_key on YouTube and Apple.
 ## What we would do differently
 
 - Check from the terminal that a source really answers `curl` before planning a whole project around it (we lost time on the fashion stores).

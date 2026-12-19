@@ -29,6 +29,8 @@ The view counts and the order of both lists change all the time, and nobody save
 
 ## 3. Schema (dataset.csv)
 
+`data/dataset.csv` is built by `bin/normalise.sh` with jq and sort, one row per video (YouTube) or song (Apple) in each sample. We chose CSV and not JSON because every sample has the same columns, so one flat table is the simplest to analyse.
+
 Every row is one video or one song in one sample. A YouTube run adds 30 rows, an Apple run adds 100 rows.
 
 | Column | What's in it | Units / format |
@@ -46,7 +48,7 @@ Every row is one video or one song in one sample. A YouTube run adds 30 rows, an
 | `comments` | Comments at that moment | Integer. Empty for Apple, or if comments are off |
 | `genre` | Main genre | Text, e.g. `Pop`. Empty for YouTube, and empty if Apple gives only "Music" |
 | `language` | Language of the song name (not the artist) | `he` if there are Hebrew letters, `ar` if Arabic letters, `en` if only English letters, `other` otherwise |
-| `song_key` | The song name only, cleaned: on YouTube, the part of the title after the first " - " (titles are usually "Artist - Song"); on Apple, `name`. In both we remove anything in brackets ("(Prod. By ...)", "[Official Video]", "(לייב ...)"), "feat./ft./&", punctuation and extra spaces, and lowercase it | Text. Used to match the same song on both platforms |
+| `song_key` | The song name only, cleaned: on YouTube, the part of the title after the first " - " (titles are usually "Artist - Song"); on Apple, `name`. In both we remove anything in brackets ("(Prod. By ...)", "[Official Video]", "(לייב ...)"), "feat./ft./&", punctuation and extra spaces, and lowercase it. On YouTube we also cut the name again at a second " - " or at " / " (e.g. "לא קונה אותי - כל העיר יודעת" → "לא קונה אותי") | Text. Used to match the same song on both platforms |
 
 ## 4. Why these columns
 
@@ -79,7 +81,7 @@ What we didn't keep, and why:
 | `comments` | `statistics.commentCount` (string → integer) | - |
 | `genre` | - | first `genres[].name` that isn't "Music" |
 | `language` | computed from the song name in `snippet.title` (part after the first " - ") | computed from `name` |
-| `song_key` | computed from `snippet.title` (part after the first " - ") | computed from `name` |
+| `song_key` | computed from `snippet.title` (part after the first " - ", cut again at a second " - " or " / ") | computed from `name` |
 
 ## 6. Expected size
 
