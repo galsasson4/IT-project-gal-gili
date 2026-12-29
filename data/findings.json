@@ -1,0 +1,1237 @@
+{
+  "about": {
+    "question": "Where do new songs in Israel become hits first - on YouTube or on Apple Music - how long does it take them to show up on the other platform, and do Hebrew and English songs behave differently?",
+    "first_sample": "2026-11-18T17:45:00Z",
+    "last_sample": "2026-12-29T14:00:00Z",
+    "samples": {
+      "youtube": 331,
+      "apple": 83
+    },
+    "rows": 18230,
+    "how_to_read": [
+      "A song is the same song on both platforms when it has the same song_key (the cleaned song name, see SOURCE.md).",
+      "first_on: the platform where we saw the song first. 'same_time' = less than 6 hours apart (Apple is sampled only every 6 hours). 'unknown' = the song was already on both charts in our first samples, so we don't know which came first.",
+      "hours_youtube_to_apple: positive = it was on YouTube that many hours before Apple; negative = Apple first. Only for songs that joined both charts after we started collecting.",
+      "already_there_at_start: the song was in the first sample of that platform, so its real first day is earlier than first_seen."
+    ]
+  },
+  "who_first": {
+    "songs_on_both": 46,
+    "youtube_first": 16,
+    "apple_first": 12,
+    "same_time": 12,
+    "unknown_already_on_both_at_start": 6,
+    "median_hours_youtube_to_apple": 4,
+    "songs_with_measured_hours": 36
+  },
+  "who_first_by_language": {
+    "he": {
+      "songs_on_both": 45,
+      "youtube_first": 16,
+      "apple_first": 11,
+      "same_time": 12,
+      "unknown_already_on_both_at_start": 6,
+      "median_hours_youtube_to_apple": 4,
+      "songs_with_measured_hours": 36
+    },
+    "other": {
+      "songs_on_both": 1,
+      "youtube_first": 0,
+      "apple_first": 1,
+      "same_time": 0,
+      "unknown_already_on_both_at_start": 0,
+      "median_hours_youtube_to_apple": null,
+      "songs_with_measured_hours": 0
+    }
+  },
+  "language_share": {
+    "youtube": {
+      "ar": {
+        "songs": 15,
+        "percent": 12.6
+      },
+      "en": {
+        "songs": 5,
+        "percent": 4.2
+      },
+      "he": {
+        "songs": 98,
+        "percent": 82.4
+      },
+      "other": {
+        "songs": 1,
+        "percent": 0.8
+      }
+    },
+    "apple": {
+      "en": {
+        "songs": 7,
+        "percent": 4.6
+      },
+      "he": {
+        "songs": 143,
+        "percent": 93.5
+      },
+      "other": {
+        "songs": 3,
+        "percent": 2
+      }
+    }
+  },
+  "songs_on_one_platform_only": {
+    "only_youtube": 73,
+    "only_apple": 107
+  },
+  "songs_on_both": [
+    {
+      "song_key": "08",
+      "title": "08",
+      "artist": "Itay Levy",
+      "language": "other",
+      "first_on": "apple",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-12-01T17:58:00Z",
+        "already_there_at_start": false,
+        "best_rank": 7,
+        "samples": 221,
+        "max_views": 985677
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 82,
+        "samples": 7
+      }
+    },
+    {
+      "song_key": "אם את כבר הולכת",
+      "title": "אם את כבר הולכת",
+      "artist": "Nadav Hanzis",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-12-18T22:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 9,
+        "samples": 129,
+        "max_views": 501495
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 35,
+        "samples": 83
+      }
+    },
+    {
+      "song_key": "בסיבוב הבא",
+      "title": "בסיבוב הבא",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-12-21T14:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 4,
+        "samples": 84,
+        "max_views": 938169
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 62,
+        "samples": 83
+      }
+    },
+    {
+      "song_key": "המבט בעיניך",
+      "title": "המבט בעיניך",
+      "artist": "Agam Buhbut",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-12-19T14:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 4,
+        "samples": 103,
+        "max_views": 880172
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 37,
+        "samples": 83
+      }
+    },
+    {
+      "song_key": "לב",
+      "title": "לב",
+      "artist": "Omer Adam",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": -6,
+      "youtube": {
+        "first_seen": "2026-12-28T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 13,
+        "samples": 19,
+        "max_views": 192578
+      },
+      "apple": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 4,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "פואבלו",
+      "title": "פואבלו",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": -8,
+      "youtube": {
+        "first_seen": "2026-12-02T20:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 25,
+        "samples": 8,
+        "max_views": 183097
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 31,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "את על הלב שלי",
+      "title": "את על הלב שלי",
+      "artist": "Nadav Hanzis",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": -10,
+      "youtube": {
+        "first_seen": "2026-12-15T10:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 12,
+        "samples": 37,
+        "max_views": 165425
+      },
+      "apple": {
+        "first_seen": "2026-12-15T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 18,
+        "samples": 36
+      }
+    },
+    {
+      "song_key": "קצת יותר",
+      "title": "קצת יותר",
+      "artist": "Nadav Hanzis",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": -12,
+      "youtube": {
+        "first_seen": "2026-12-15T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 6,
+        "samples": 79,
+        "max_views": 392117
+      },
+      "apple": {
+        "first_seen": "2026-12-15T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 15,
+        "samples": 36
+      }
+    },
+    {
+      "song_key": "כל היופי שלך",
+      "title": "כל היופי שלך",
+      "artist": "Omer Adam",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": -18,
+      "youtube": {
+        "first_seen": "2026-12-28T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 18,
+        "samples": 13,
+        "max_views": 164435
+      },
+      "apple": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 9,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "טיזינג",
+      "title": "טיזינג",
+      "artist": "Omer Adam",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": -24,
+      "youtube": {
+        "first_seen": "2026-12-28T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 20,
+        "samples": 2,
+        "max_views": 109870
+      },
+      "apple": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 7,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "כשהגלגל יסתובב",
+      "title": "כשהגלגל יסתובב",
+      "artist": "Omer Adam",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": -42,
+      "youtube": {
+        "first_seen": "2026-12-29T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 18,
+        "samples": 2,
+        "max_views": 146166
+      },
+      "apple": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 11,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "לב שבור שמפניות ומאניות הייתי חוזרת לזאת שניצחה",
+      "title": "לב שבור & שמפניות ומאניות & הייתי חוזרת & לזאת שניצחה (LIVE)",
+      "artist": "Rinat Bar, Eden Ben Zaken, Agam Buhbut & היסטריה",
+      "language": "he",
+      "first_on": "apple",
+      "hours_youtube_to_apple": -50,
+      "youtube": {
+        "first_seen": "2026-12-21T14:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 2,
+        "samples": 82,
+        "max_views": 1157816
+      },
+      "apple": {
+        "first_seen": "2026-12-19T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 9,
+        "samples": 18
+      }
+    },
+    {
+      "song_key": "החיבוק האחרון",
+      "title": "החיבוק האחרון",
+      "artist": "Omer Adam & Osher Cohen",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 4,
+      "youtube": {
+        "first_seen": "2026-12-27T14:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 8,
+        "samples": 25,
+        "max_views": 407833
+      },
+      "apple": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 3,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "מישהו שיראה אותי באמת",
+      "title": "מישהו שיראה אותי באמת",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 4,
+      "youtube": {
+        "first_seen": "2026-12-02T08:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 1,
+        "samples": 212,
+        "max_views": 2656681
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 1,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "סטלות",
+      "title": "סטלות",
+      "artist": "Sasson Efram Shaulov",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 4,
+      "youtube": {
+        "first_seen": "2026-12-13T20:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 1,
+        "samples": 190,
+        "max_views": 1772751
+      },
+      "apple": {
+        "first_seen": "2026-12-14T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 19,
+        "samples": 40
+      }
+    },
+    {
+      "song_key": "בואי לאמת",
+      "title": "בואי לאמת",
+      "artist": "Shlomo Artzi & Odeya",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 0,
+      "youtube": {
+        "first_seen": "2026-12-04T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 24,
+        "samples": 66,
+        "max_views": 471682
+      },
+      "apple": {
+        "first_seen": "2026-12-04T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 87,
+        "samples": 6
+      }
+    },
+    {
+      "song_key": "הארי פוטר",
+      "title": "הארי פוטר",
+      "artist": "Omer Adam",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 0,
+      "youtube": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 7,
+        "samples": 23,
+        "max_views": 350394
+      },
+      "apple": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 4,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "חלומות וחלונות שחורים",
+      "title": "חלומות וחלונות שחורים",
+      "artist": "Omer Adam",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 0,
+      "youtube": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 11,
+        "samples": 22,
+        "max_views": 260902
+      },
+      "apple": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 1,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "כבר לא כזה",
+      "title": "כבר לא כזה",
+      "artist": "Nadav Hanzis",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 0,
+      "youtube": {
+        "first_seen": "2026-12-15T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 3,
+        "samples": 176,
+        "max_views": 940404
+      },
+      "apple": {
+        "first_seen": "2026-12-15T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 8,
+        "samples": 36
+      }
+    },
+    {
+      "song_key": "לילה לבן",
+      "title": "לילה לבן",
+      "artist": "Nadav Hanzis",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 0,
+      "youtube": {
+        "first_seen": "2026-12-14T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 1,
+        "samples": 179,
+        "max_views": 2018648
+      },
+      "apple": {
+        "first_seen": "2026-12-14T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 2,
+        "samples": 37
+      }
+    },
+    {
+      "song_key": "סט של מיטה גאמי",
+      "title": "סט של מיטה גאמי",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": 0,
+      "youtube": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 24,
+        "samples": 9,
+        "max_views": 196277
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 22,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "לילה טוב",
+      "title": "לילה טוב",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": -2,
+      "youtube": {
+        "first_seen": "2026-12-02T14:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 19,
+        "samples": 10,
+        "max_views": 189161
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 11,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "שפכי כמים ליבך",
+      "title": "שפכי כמים ליבך",
+      "artist": "Ben Zur",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": -2,
+      "youtube": {
+        "first_seen": "2026-12-10T08:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 9,
+        "samples": 212,
+        "max_views": 774603
+      },
+      "apple": {
+        "first_seen": "2026-12-10T06:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 41,
+        "samples": 55
+      }
+    },
+    {
+      "song_key": "מיליון פעם",
+      "title": "מיליון פעם",
+      "artist": "Omer Adam",
+      "language": "he",
+      "first_on": "same_time",
+      "hours_youtube_to_apple": -4,
+      "youtube": {
+        "first_seen": "2026-12-27T22:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 3,
+        "samples": 21,
+        "max_views": 348530
+      },
+      "apple": {
+        "first_seen": "2026-12-27T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 1,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "גולגול מנקות",
+      "title": "גולגול מנקות",
+      "artist": "Young Buta",
+      "language": "he",
+      "first_on": "unknown",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 2,
+        "samples": 101,
+        "max_views": 3942280
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 3,
+        "samples": 83
+      }
+    },
+    {
+      "song_key": "לא קונה אותי",
+      "title": "לא קונה אותי",
+      "artist": "Mor",
+      "language": "he",
+      "first_on": "unknown",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 6,
+        "samples": 5,
+        "max_views": 2262372
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 6,
+        "samples": 83
+      }
+    },
+    {
+      "song_key": "מטריקס",
+      "title": "מטריקס",
+      "artist": "Mor",
+      "language": "he",
+      "first_on": "unknown",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 1,
+        "samples": 282,
+        "max_views": 7198353
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 1,
+        "samples": 83
+      }
+    },
+    {
+      "song_key": "עץ או פלי",
+      "title": "עץ או פלי",
+      "artist": "Hateomim",
+      "language": "he",
+      "first_on": "unknown",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 7,
+        "samples": 4,
+        "max_views": 2388559
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 59,
+        "samples": 29
+      }
+    },
+    {
+      "song_key": "קאט לדבר הבא",
+      "title": "קאט לדבר הבא",
+      "artist": "Nadav Hanzis",
+      "language": "he",
+      "first_on": "unknown",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 2,
+        "samples": 4,
+        "max_views": 5767796
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 2,
+        "samples": 83
+      }
+    },
+    {
+      "song_key": "קומראן",
+      "title": "קומראן",
+      "artist": "Ofek Adanek",
+      "language": "he",
+      "first_on": "unknown",
+      "hours_youtube_to_apple": null,
+      "youtube": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 1,
+        "samples": 269,
+        "max_views": 5062550
+      },
+      "apple": {
+        "first_seen": "2026-11-18T17:45:00Z",
+        "already_there_at_start": true,
+        "best_rank": 2,
+        "samples": 83
+      }
+    },
+    {
+      "song_key": "כשאחר",
+      "title": "כשאחר (LIVE)",
+      "artist": "Eyal Golan, Nadav Hanzis & היסטריה",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 156,
+      "youtube": {
+        "first_seen": "2026-12-19T14:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 19,
+        "samples": 36,
+        "max_views": 172671
+      },
+      "apple": {
+        "first_seen": "2026-12-26T02:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 80,
+        "samples": 7
+      }
+    },
+    {
+      "song_key": "אמאלה",
+      "title": "אמאלה",
+      "artist": "Roei Adam",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 18,
+      "youtube": {
+        "first_seen": "2026-12-01T17:58:00Z",
+        "already_there_at_start": false,
+        "best_rank": 3,
+        "samples": 326,
+        "max_views": 1888930
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 9,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "בא לי הביתה",
+      "title": "בא לי הביתה",
+      "artist": "Ben Zur & Odeya",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 18,
+      "youtube": {
+        "first_seen": "2026-12-10T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 9,
+        "samples": 75,
+        "max_views": 253872
+      },
+      "apple": {
+        "first_seen": "2026-12-10T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 53,
+        "samples": 44
+      }
+    },
+    {
+      "song_key": "בסוף אני רק בן אדם",
+      "title": "בסוף אני רק בן אדם",
+      "artist": "Ben Zur",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 18,
+      "youtube": {
+        "first_seen": "2026-12-13T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 26,
+        "samples": 10,
+        "max_views": 77272
+      },
+      "apple": {
+        "first_seen": "2026-12-14T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 97,
+        "samples": 5
+      }
+    },
+    {
+      "song_key": "טומי",
+      "title": "טומי",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 18,
+      "youtube": {
+        "first_seen": "2026-12-01T17:58:00Z",
+        "already_there_at_start": false,
+        "best_rank": 2,
+        "samples": 256,
+        "max_views": 1787515
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 10,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "סדום",
+      "title": "סדום",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 18,
+      "youtube": {
+        "first_seen": "2026-12-01T17:58:00Z",
+        "already_there_at_start": false,
+        "best_rank": 2,
+        "samples": 256,
+        "max_views": 1761028
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 4,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "עיר מדבר",
+      "title": "עיר מדבר",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 18,
+      "youtube": {
+        "first_seen": "2026-12-01T17:58:00Z",
+        "already_there_at_start": false,
+        "best_rank": 6,
+        "samples": 62,
+        "max_views": 574078
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 6,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "חוזר בחזרה",
+      "title": "חוזר בחזרה",
+      "artist": "Eden Ben Zaken & Gal Adam",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 16,
+      "youtube": {
+        "first_seen": "2026-12-01T20:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 13,
+        "samples": 17,
+        "max_views": 352093
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 13,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "גנגסטרית של החיים",
+      "title": "גנגסטרית של החיים",
+      "artist": "Ben Zur",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 14,
+      "youtube": {
+        "first_seen": "2026-12-09T22:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 5,
+        "samples": 237,
+        "max_views": 1109900
+      },
+      "apple": {
+        "first_seen": "2026-12-10T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 25,
+        "samples": 54
+      }
+    },
+    {
+      "song_key": "מראה שבורה",
+      "title": "מראה שבורה",
+      "artist": "Eden Ben Zaken",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 14,
+      "youtube": {
+        "first_seen": "2026-12-01T22:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 14,
+        "samples": 14,
+        "max_views": 220033
+      },
+      "apple": {
+        "first_seen": "2026-12-02T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 25,
+        "samples": 79
+      }
+    },
+    {
+      "song_key": "נהר האמת",
+      "title": "נהר האמת",
+      "artist": "Ben Zur",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 12,
+      "youtube": {
+        "first_seen": "2026-12-10T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 18,
+        "samples": 49,
+        "max_views": 98273
+      },
+      "apple": {
+        "first_seen": "2026-12-11T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 79,
+        "samples": 27
+      }
+    },
+    {
+      "song_key": "תמות מפחד",
+      "title": "תמות מפחד",
+      "artist": "Noa Kirel",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 12,
+      "youtube": {
+        "first_seen": "2026-12-18T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 16,
+        "samples": 134,
+        "max_views": 3587404
+      },
+      "apple": {
+        "first_seen": "2026-12-19T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 59,
+        "samples": 20
+      }
+    },
+    {
+      "song_key": "לוחמת",
+      "title": "לוחמת (LIVE)",
+      "artist": "Eyal Golan, Agam Buhbut & היסטריה",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 10,
+      "youtube": {
+        "first_seen": "2026-12-19T14:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 7,
+        "samples": 56,
+        "max_views": 306403
+      },
+      "apple": {
+        "first_seen": "2026-12-20T00:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 85,
+        "samples": 8
+      }
+    },
+    {
+      "song_key": "בריאות הנפש",
+      "title": "בריאות הנפש",
+      "artist": "Ben Zur",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 8,
+      "youtube": {
+        "first_seen": "2026-12-14T10:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 24,
+        "samples": 3,
+        "max_views": 69383
+      },
+      "apple": {
+        "first_seen": "2026-12-14T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 100,
+        "samples": 1
+      }
+    },
+    {
+      "song_key": "היום אני שמח",
+      "title": "היום אני שמח",
+      "artist": "Ben Zur",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 8,
+      "youtube": {
+        "first_seen": "2026-12-10T10:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 14,
+        "samples": 51,
+        "max_views": 113161
+      },
+      "apple": {
+        "first_seen": "2026-12-10T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 54,
+        "samples": 47
+      }
+    },
+    {
+      "song_key": "כאבים של אהבה",
+      "title": "כאבים של אהבה",
+      "artist": "Eyal Golan",
+      "language": "he",
+      "first_on": "youtube",
+      "hours_youtube_to_apple": 6,
+      "youtube": {
+        "first_seen": "2026-12-17T12:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 9,
+        "samples": 146,
+        "max_views": 662240
+      },
+      "apple": {
+        "first_seen": "2026-12-17T18:00:00Z",
+        "already_there_at_start": false,
+        "best_rank": 58,
+        "samples": 10
+      }
+    }
+  ],
+  "top_youtube_by_views": [
+    {
+      "title": "Al Shami - Taa [Official Music Video] (2026) / الشامي - تعا",
+      "channel": "Al Shami - الشامي",
+      "item_id": "XXSNzN8wMTM",
+      "language": "ar",
+      "views": 31402240,
+      "best_rank": 5,
+      "views_per_day": 671768
+    },
+    {
+      "title": "Elyanna - Ghazali (Official Music Video)",
+      "channel": "Elyanna اليانا",
+      "item_id": "IExipzgmKxM",
+      "language": "en",
+      "views": 25618108,
+      "best_rank": 18,
+      "views_per_day": 1100957
+    },
+    {
+      "title": "Al Shami - Eja el Leil [Official Lyric Video] (2026) / الشامي - إجا الليل",
+      "channel": "Al Shami - الشامي",
+      "item_id": "bjgcPUIGkes",
+      "language": "ar",
+      "views": 19652548,
+      "best_rank": 12,
+      "views_per_day": 1548698
+    },
+    {
+      "title": "Adam - Yemken (Official Music Video) | آدم - يمكن",
+      "channel": "Adam | آدم",
+      "item_id": "s0iDvn2dhbM",
+      "language": "ar",
+      "views": 16883273,
+      "best_rank": 8,
+      "views_per_day": 650412
+    },
+    {
+      "title": "Fadel Chaker - Nam El Layl | فضل شاكر - نام الليل (حصريا من ألبوم حلم جديد) | 2026",
+      "channel": "Fadel Chaker",
+      "item_id": "mx0KW0sDhHE",
+      "language": "ar",
+      "views": 10906701,
+      "best_rank": 28,
+      "views_per_day": null
+    },
+    {
+      "title": "Fadel Chaker - Omrya El Bagi | فضل شاكر - عمري الباقي (حصريا من ألبوم حلم جديد) | 2026",
+      "channel": "Fadel Chaker",
+      "item_id": "mI6Ovgi9IGg",
+      "language": "ar",
+      "views": 9726536,
+      "best_rank": 26,
+      "views_per_day": 665051
+    },
+    {
+      "title": "Nassif Zeytoun - Hawdi Ouyoun [Official Music Video] (2026) / ناصيف زيتون - هودي عيون",
+      "channel": "Nassif Zeytoun",
+      "item_id": "8N-ggF6RVLs",
+      "language": "ar",
+      "views": 8123104,
+      "best_rank": 15,
+      "views_per_day": 358881
+    },
+    {
+      "title": "מור  - מטריקס (Prod. By Jo Cohen)",
+      "channel": "מור - הערוץ הרשמי",
+      "item_id": "8kjAA-kDhv8",
+      "language": "he",
+      "views": 7198353,
+      "best_rank": 1,
+      "views_per_day": 147237
+    },
+    {
+      "title": "נדב חנציס - קאט לדבר הבא (Prod. By Nuri)",
+      "channel": "Nadav Hanzis",
+      "item_id": "FuCCIq9h3G0",
+      "language": "he",
+      "views": 5767796,
+      "best_rank": 2,
+      "views_per_day": 155806
+    },
+    {
+      "title": "Georges Wassouf - El Hob Mokhif [Official Music Video] (2026) / جورج وسوف - الحب  مخيف",
+      "channel": "Georges Wassouf",
+      "item_id": "pfa2qHKNr08",
+      "language": "ar",
+      "views": 5259283,
+      "best_rank": 17,
+      "views_per_day": 314198
+    }
+  ],
+  "fastest_growing_youtube": [
+    {
+      "title": "Al Shami - Eja el Leil [Official Lyric Video] (2026) / الشامي - إجا الليل",
+      "channel": "Al Shami - الشامي",
+      "item_id": "bjgcPUIGkes",
+      "language": "ar",
+      "views": 19652548,
+      "best_rank": 12,
+      "views_per_day": 1548698
+    },
+    {
+      "title": "Elyanna - Ghazali (Official Music Video)",
+      "channel": "Elyanna اليانا",
+      "item_id": "IExipzgmKxM",
+      "language": "en",
+      "views": 25618108,
+      "best_rank": 18,
+      "views_per_day": 1100957
+    },
+    {
+      "title": "Al Shami - Taa [Official Music Video] (2026) / الشامي - تعا",
+      "channel": "Al Shami - الشامي",
+      "item_id": "XXSNzN8wMTM",
+      "language": "ar",
+      "views": 31402240,
+      "best_rank": 5,
+      "views_per_day": 671768
+    },
+    {
+      "title": "Fadel Chaker - Omrya El Bagi | فضل شاكر - عمري الباقي (حصريا من ألبوم حلم جديد) | 2026",
+      "channel": "Fadel Chaker",
+      "item_id": "mI6Ovgi9IGg",
+      "language": "ar",
+      "views": 9726536,
+      "best_rank": 26,
+      "views_per_day": 665051
+    },
+    {
+      "title": "Adam - Yemken (Official Music Video) | آدم - يمكن",
+      "channel": "Adam | آدم",
+      "item_id": "s0iDvn2dhbM",
+      "language": "ar",
+      "views": 16883273,
+      "best_rank": 8,
+      "views_per_day": 650412
+    },
+    {
+      "title": "Nassif Zeytoun - Hawdi Ouyoun [Official Music Video] (2026) / ناصيف زيتون - هودي عيون",
+      "channel": "Nassif Zeytoun",
+      "item_id": "8N-ggF6RVLs",
+      "language": "ar",
+      "views": 8123104,
+      "best_rank": 15,
+      "views_per_day": 358881
+    },
+    {
+      "title": "Georges Wassouf - El Hob Mokhif [Official Music Video] (2026) / جورج وسوف - الحب  مخيف",
+      "channel": "Georges Wassouf",
+      "item_id": "pfa2qHKNr08",
+      "language": "ar",
+      "views": 5259283,
+      "best_rank": 17,
+      "views_per_day": 314198
+    },
+    {
+      "title": "נועה קירל - תמות מפחד (Prod. By Nuri)",
+      "channel": "Noa Kirel",
+      "item_id": "-heLoPxC48g",
+      "language": "he",
+      "views": 3587404,
+      "best_rank": 16,
+      "views_per_day": 258224
+    },
+    {
+      "title": "Wael Kfoury - Albi El Ghali (Official Lyric Video 2026) | وائل كفوري - قلبي الغالي",
+      "channel": "Wael Kfoury | وائل كفوري",
+      "item_id": "ZzayZgCSSlg",
+      "language": "ar",
+      "views": 4664871,
+      "best_rank": 13,
+      "views_per_day": 257101
+    },
+    {
+      "title": "امشي وعيونك قدامك",
+      "channel": "Yarob Radwan - Topic",
+      "item_id": "fkBywLXugQQ",
+      "language": "ar",
+      "views": 1941706,
+      "best_rank": 28,
+      "views_per_day": 218536
+    }
+  ]
+}
