@@ -65,7 +65,14 @@ Every run writes to `~/collect.log` (outside the project), so we can see what ha
 
 ## Findings
 
-None yet - automatic collection on the course server started on 1.12.2026.
+Data from 1.12 to 29.12.2026, from `data/findings.json` (built by `bin/analyse.sh`):
+
+- **Hebrew rules both charts.** 82.4% of the songs we saw on YouTube's IL music chart are in Hebrew, and 93.5% on Apple's top 100 IL. YouTube also has Arabic songs (15 songs, 12.6%) and Apple has none. English is rare on both (5 songs on YouTube, 7 on Apple).
+- **Most songs are on one platform only.** 73 songs were only on YouTube and 107 only on Apple. Only 46 songs were on both.
+- **Who is first:** of the 46, YouTube was first for 16 songs, Apple for 12, 12 showed up on both at about the same time (less than 6 hours apart) and 6 were already on both when we started. So YouTube is a little ahead, but not by much.
+- **How long it takes:** the median is 4 hours from YouTube to Apple (36 songs where we could measure it). That's less than the 6 hours between Apple samples, so in practice most songs reach both charts at about the same time.
+- **Hebrew vs English:** we can't compare them. 45 of the 46 songs on both platforms are in Hebrew - no English song made it to both charts in this period.
+- **Careful:** Apple was not sampled from 20.12 06:00 to 25.12 18:00 (see What broke). A song that joined both charts on those days looks "YouTube first" in our data, so the YouTube-first number may be a bit too high.
 
 ## What broke and how we handled it
 
@@ -98,6 +105,8 @@ Fix (in collect.sh): Apple gets 3 tries, 30 seconds apart. If all 3 fail, the Yo
 **9.12.2026 - YouTube failed once.** gaps.sh listed `raw/2026-12-09/1000.json` as missing. In the log: `2026-12-09T10:00:21Z ERROR: YouTube download failed, nothing saved`, and the runs at 08:00 and 12:00 were fine, so it was probably a temporary error. At that time the script tried YouTube only once. Since 12.12 every curl runs with `--retry 2 --retry-delay 30`, so an error like this now gets 2 more tries.
 
 **19.12.2026 - Hebrew song names were cut in the wrong place.** In the first version of normalise.sh, the song_key of "מטריקס" came out as "יקס". We used jq's `index(" - ")` to find the dash between the artist and the song, but jq counts the position in bytes, and a Hebrew letter is 2 bytes in UTF-8, so the cut was too far to the right. Fix: find the dash with a regex (`sub("^.*?\\s[-–]\\s"; "")`), which works by letters. We found it by checking that the same song gets the same song_key on YouTube and Apple.
+
+**20.12-25.12.2026 - Apple could not be reached for almost 6 days.** gaps.sh showed Apple missing at every Apple hour from 20.12 06:00 to 25.12 18:00, also in the retries. YouTube was saved every time, so the fix from 4.12 worked. In the samples, `apple_error` was "failed after 3 tries (HTTP 000)" 47 times, and in the log curl wrote `curl: (7) Failed to connect to rss.marketingtools.apple.com port 443 after 0 ms: Connection refused`. HTTP 000 means curl got no answer at all - the connection was refused before any request was sent. It was refused after 0-10 ms, so it wasn't Apple being slow like the 504 in early December, and it was probably blocked somewhere close to the course server, but we don't know where (maybe on purpose, the course server is unstable by design). It came back by itself on 26.12. We also found that the message "failed after 3 tries" was wrong here: each run took 2 seconds, because curl's `--retry` doesn't retry a refused connection, so there was only one try. What we did: nothing to fix for the outage itself - retrying for 6 days wouldn't help and we don't fill gaps. The missing Apple samples stay missing and we mention them in Findings. Next time we'd look at the log more often, so we notice a long outage sooner.
 ## What we would do differently
 
 - Check from the terminal that a source really answers `curl` before planning a whole project around it (we lost time on the fashion stores).
