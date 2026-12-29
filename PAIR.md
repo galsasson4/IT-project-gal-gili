@@ -84,3 +84,18 @@ Prompts (Gal):
   server samples with rsync, ran the scripts on all our data, pushed raw/ and
   data/dataset.csv, and updated README (how to run, the gaps found) and
   SOURCE (song_key details, why CSV).
+  ## Week 9 - analyse.sh (exercise 8)
+- **Gal:** wrote `bin/analyse.sh` (data/dataset.csv -> data/findings.json):
+  for every song on both platforms, which one had it first and how many hours
+  later it reached the other one, the same split by language, the language
+  share on each platform, and the top YouTube videos by views and by views per
+  day. Decided that songs already on a chart in our first sample don't get a
+  "first seen" time, and that less than 6 hours apart counts as the same time
+  (Apple is sampled every 6 hours). Committed and pushed the script. Used
+  Claude to help write and test it.
+- **Gili:** downloaded the server samples 19.12-29.12 with rsync, ran
+  normalise.sh, gaps.sh and analyse.sh on all the data and pushed raw/,
+  dataset.csv and findings.json. Found the Apple outage of 20.12-25.12 with
+  gaps.sh and the log (HTTP 000, connection refused), and wrote the Findings
+  section and the What broke entry in README. Used Claude to read the logs and
+  to help write the README text.
