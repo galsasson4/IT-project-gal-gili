@@ -1,0 +1,457 @@
+{
+  "youtube": {
+    "items": [
+      {
+        "id": "2p33q9pakYc",
+        "snippet": {
+          "publishedAt": "2026-12-14T11:30:04Z",
+          "channelId": "UCDW_GL5_g0u1aHw5ogfWy5A",
+          "title": "נדב חנציס - לילה לבן (Prod By. Penn x Jonno)",
+          "channelTitle": "Nadav Hanzis",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "637816",
+          "likeCount": "4239",
+          "commentCount": "195"
+        }
+      },
+      {
+        "id": "2epkZXzWpGU",
+        "snippet": {
+          "publishedAt": "2026-12-13T08:00:19Z",
+          "channelId": "UCehDC9d0itf_4Ylpknlh8iA",
+          "title": "ששון איפרם שאולוב - סטלות (Prod. By Benno)",
+          "channelTitle": "ששון איפרם שאולוב",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "814241",
+          "likeCount": "4819",
+          "commentCount": "244"
+        }
+      },
+      {
+        "id": "-ODFniY90tI",
+        "snippet": {
+          "publishedAt": "2026-12-01T10:00:31Z",
+          "channelId": "UCt927ZDEsYMJL_8PXqMiVhg",
+          "title": "עדן בן זקן - מישהו שיראה אותי באמת (Prod. By Bleu)",
+          "channelTitle": "עדן בן זקן - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "2012274",
+          "likeCount": "6684",
+          "commentCount": "205"
+        }
+      },
+      {
+        "id": "PQ2RDiyyeYE",
+        "snippet": {
+          "publishedAt": "2026-12-14T11:30:08Z",
+          "channelId": "UCDW_GL5_g0u1aHw5ogfWy5A",
+          "title": "נדב חנציס - כבר לא כזה (Prod. By Penn)",
+          "channelTitle": "Nadav Hanzis",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "300536",
+          "likeCount": "1829",
+          "commentCount": "77"
+        }
+      },
+      {
+        "id": "3Fy9RIhNavg",
+        "snippet": {
+          "publishedAt": "2026-12-01T10:00:40Z",
+          "channelId": "UCt927ZDEsYMJL_8PXqMiVhg",
+          "title": "עדן בן זקן - טומי (Prod. By Maor Shitrit)",
+          "channelTitle": "עדן בן זקן - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1582686",
+          "likeCount": "4776",
+          "commentCount": "228"
+        }
+      },
+      {
+        "id": "X3oq4z85tfA",
+        "snippet": {
+          "publishedAt": "2026-12-09T08:00:11Z",
+          "channelId": "UCWBO6JcrL1q5oz-AgtPViyA",
+          "title": "בן צור - גנגסטרית של החיים (Prod. By Omri Dehan‎ x Eliran Eliyahu x Dean)",
+          "channelTitle": "בן צור הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "511281",
+          "likeCount": "2796",
+          "commentCount": "84"
+        }
+      },
+      {
+        "id": "0UbE516M6C8",
+        "snippet": {
+          "publishedAt": "2026-12-01T10:00:09Z",
+          "channelId": "UCt927ZDEsYMJL_8PXqMiVhg",
+          "title": "עדן בן זקן - סדום (Prod. By Penn)",
+          "channelTitle": "עדן בן זקן - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1568460",
+          "likeCount": "5648",
+          "commentCount": "315"
+        }
+      },
+      {
+        "id": "1TAuiaxqJTY",
+        "snippet": {
+          "publishedAt": "2026-11-17T10:00:10Z",
+          "channelId": "UC7MPaE3UzABzKSrLSRW3H4g",
+          "title": "אופק אדנק - קומראן (Prod. By 1Family)",
+          "channelTitle": "אופק אדנק Ofek Adanek"
+        },
+        "statistics": {
+          "viewCount": "4606421",
+          "likeCount": "13823",
+          "commentCount": "666"
+        }
+      },
+      {
+        "id": "nkIjjFjb_Jk",
+        "snippet": {
+          "publishedAt": "2026-12-14T11:30:11Z",
+          "channelId": "UCDW_GL5_g0u1aHw5ogfWy5A",
+          "title": "נדב חנציס - קצת יותר (Prod. By NURI)",
+          "channelTitle": "Nadav Hanzis",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "182111",
+          "likeCount": "1551",
+          "commentCount": "64"
+        }
+      },
+      {
+        "id": "7-6YZhBspbA",
+        "snippet": {
+          "publishedAt": "2026-12-09T08:00:08Z",
+          "channelId": "UCWBO6JcrL1q5oz-AgtPViyA",
+          "title": "בן צור - שפכי כמים ליבך (Prod. By Matan Dror)",
+          "channelTitle": "בן צור הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "395482",
+          "likeCount": "2923",
+          "commentCount": "134"
+        }
+      },
+      {
+        "id": "JR-C-qoy22M",
+        "snippet": {
+          "publishedAt": "2026-12-17T18:01:34Z",
+          "channelId": "UCQ6gE6-7dWPJvowNRNEzwlA",
+          "title": "עדן בן זקן & אגם בוחבוט - המבט בעיניך / אגרוף (מתוך המופע היסטריה 2026)",
+          "channelTitle": "היסטריה",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "154177",
+          "likeCount": "1021",
+          "commentCount": "27"
+        }
+      },
+      {
+        "id": "SzvDivWP5y0",
+        "snippet": {
+          "publishedAt": "2026-12-10T10:02:47Z",
+          "channelId": "UCKw5dh0Q1Y_SvsW4nXnLjcg",
+          "title": "איתי לוי - מחרוזת קעקוע על הלב (מנורה לייב 2026)",
+          "channelTitle": "איתי לוי - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "639342",
+          "likeCount": "1012",
+          "commentCount": "56"
+        }
+      },
+      {
+        "id": "l2ZTcheZShs",
+        "snippet": {
+          "publishedAt": "2026-12-09T08:00:17Z",
+          "channelId": "UCWBO6JcrL1q5oz-AgtPViyA",
+          "title": "‏בן צור - ⁦148 BPM⁩ ⁦(Prod. By Omri Dehan x Eliran Eliyahu)⁩‏",
+          "channelTitle": "בן צור הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "364326",
+          "likeCount": "3254",
+          "commentCount": "244"
+        }
+      },
+      {
+        "id": "R-xJ5N9-DCo",
+        "snippet": {
+          "publishedAt": "2026-11-30T10:00:04Z",
+          "channelId": "UC77CkT9Ck-Pi79o70J9C3Lg",
+          "title": "רואי אדם - אמאלה (Prod. By Netanel Sasson)",
+          "channelTitle": "רואי אדם - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1265132",
+          "likeCount": "4448",
+          "commentCount": "374"
+        }
+      },
+      {
+        "id": "1lKtarCdKE4",
+        "snippet": {
+          "publishedAt": "2026-12-16T21:00:06Z",
+          "channelId": "UCrI0Slej0fiiwYPhR1EmFBw",
+          "title": "אייל גולן - כאבים של אהבה (by OFFIR MALOL)",
+          "channelTitle": "EyalGolanOfficial",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "327186",
+          "likeCount": "4941",
+          "commentCount": "556"
+        }
+      },
+      {
+        "id": "RNqtC0AZkb8",
+        "snippet": {
+          "publishedAt": "2026-12-17T18:00:42Z",
+          "channelId": "UCQ6gE6-7dWPJvowNRNEzwlA",
+          "title": "אגם בוחבוט & נדב חנציס - שירי דיכאון / אהבה ראשונה (מתוך המופע היסטריה 2026)",
+          "channelTitle": "היסטריה",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "123922",
+          "likeCount": "677",
+          "commentCount": "24"
+        }
+      },
+      {
+        "id": "DamDPi8OW8c",
+        "snippet": {
+          "publishedAt": "2026-12-08T13:29:57Z",
+          "channelId": "UCqwksirKYsda-w1mGWBtPVg",
+          "title": "מור - מטריקס (מתוך מנורה לייב 360)",
+          "channelTitle": "מור - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "388354",
+          "likeCount": "2078",
+          "commentCount": "105"
+        }
+      },
+      {
+        "id": "ciXUaBkJgso",
+        "snippet": {
+          "publishedAt": "2026-12-17T18:01:24Z",
+          "channelId": "UCQ6gE6-7dWPJvowNRNEzwlA",
+          "title": "אייל גולן & אגם בוחבוט - לוחמת (מתוך המופע היסטריה 2026)",
+          "channelTitle": "היסטריה",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "118092",
+          "likeCount": "623",
+          "commentCount": "43"
+        }
+      },
+      {
+        "id": "FdaEf0oQjvc",
+        "snippet": {
+          "publishedAt": "2026-12-08T08:00:06Z",
+          "channelId": "UCPRhKjJ_3RjO9DgZyM5AwxQ",
+          "title": "בר צברי - פוקר | Bar Tzabary - Poker",
+          "channelTitle": "BarTzabaryOfficial",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "333615",
+          "likeCount": "1839",
+          "commentCount": "107"
+        }
+      },
+      {
+        "id": "Kbkn1crPNx4",
+        "snippet": {
+          "publishedAt": "2026-12-17T18:01:11Z",
+          "channelId": "UCQ6gE6-7dWPJvowNRNEzwlA",
+          "title": "דודו אהרון & רינת בר - הגורל הזה (מתוך המופע היסטריה 2026)",
+          "channelTitle": "היסטריה",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "95090",
+          "likeCount": "364",
+          "commentCount": "19"
+        }
+      },
+      {
+        "id": "xjhZf_SdT24",
+        "snippet": {
+          "publishedAt": "2026-12-17T18:01:49Z",
+          "channelId": "UCQ6gE6-7dWPJvowNRNEzwlA",
+          "title": "אייל גולן & עדן חסון - נגעת לי בלב / כשנגמרת הסופה / שקרים /גדל לי קצת זקן (מתוך המופע היסטריה 2026)",
+          "channelTitle": "היסטריה",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "94054",
+          "likeCount": "568",
+          "commentCount": "34"
+        }
+      },
+      {
+        "id": "GUpujeWJTdU",
+        "snippet": {
+          "publishedAt": "2026-12-17T18:00:56Z",
+          "channelId": "UCQ6gE6-7dWPJvowNRNEzwlA",
+          "title": "נדב חנציס & דודו אהרון - אם את כבר הולכת / בחלומות שלנו (מתוך המופע היסטריה 2026)",
+          "channelTitle": "היסטריה",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "79152",
+          "likeCount": "413",
+          "commentCount": "14"
+        }
+      },
+      {
+        "id": "iQQzNj-64hw",
+        "snippet": {
+          "publishedAt": "2026-12-17T18:01:18Z",
+          "channelId": "UCQ6gE6-7dWPJvowNRNEzwlA",
+          "title": "אייל גולן & נדב חנציס - כשאחר (מתוך המופע היסטריה 2026)",
+          "channelTitle": "היסטריה",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "82705",
+          "likeCount": "428",
+          "commentCount": "13"
+        }
+      },
+      {
+        "id": "s0iDvn2dhbM",
+        "snippet": {
+          "publishedAt": "2026-12-02T14:00:06Z",
+          "channelId": "UC3uOwAgmquYz0bPNcvXILzg",
+          "title": "Adam - Yemken (Official Music Video) | آدم - يمكن",
+          "channelTitle": "Adam | آدم",
+          "defaultAudioLanguage": "ar"
+        },
+        "statistics": {
+          "viewCount": "13977108",
+          "likeCount": "69288",
+          "commentCount": "2233"
+        }
+      },
+      {
+        "id": "-heLoPxC48g",
+        "snippet": {
+          "publishedAt": "2026-12-17T08:00:10Z",
+          "channelId": "UC7sHZrh1-mdwyBLq52m1MSw",
+          "title": "נועה קירל - תמות מפחד (Prod. By Nuri)",
+          "channelTitle": "Noa Kirel",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "1307930",
+          "likeCount": "5854",
+          "commentCount": "328"
+        }
+      },
+      {
+        "id": "j6sojvPKfgU",
+        "snippet": {
+          "publishedAt": "2026-12-13T08:00:29Z",
+          "channelId": "UC8LOnmjkFFYKrAh8peh2QTA",
+          "title": "אבי אבורומי - מישהי כמוך (Prod. By Nuri)",
+          "channelTitle": "Avi Aburomi",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "186257",
+          "likeCount": "2274",
+          "commentCount": "466"
+        }
+      },
+      {
+        "id": "gVFncBcuPDg",
+        "snippet": {
+          "publishedAt": "2026-11-26T14:58:19Z",
+          "channelId": "UCKw5dh0Q1Y_SvsW4nXnLjcg",
+          "title": "איתי לוי - 08 (מנורה לייב)",
+          "channelTitle": "איתי לוי - הערוץ הרשמי",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "979132",
+          "likeCount": "928",
+          "commentCount": "38"
+        }
+      },
+      {
+        "id": "Ok-rvS2PIRU",
+        "snippet": {
+          "publishedAt": "2026-12-17T18:01:02Z",
+          "channelId": "UCQ6gE6-7dWPJvowNRNEzwlA",
+          "title": "עדן חסון & רינת בר - עושה לי צרות / נופלת לך (מתוך המופע היסטריה 2026)",
+          "channelTitle": "היסטריה",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "64496",
+          "likeCount": "334",
+          "commentCount": "10"
+        }
+      },
+      {
+        "id": "5QsDGy6DY8A",
+        "snippet": {
+          "publishedAt": "2026-12-10T09:57:17Z",
+          "channelId": "UCfD6yvwhKhDXccuFQYLtXxA",
+          "title": "מוטי טקה - ארבע בבוקר",
+          "channelTitle": "‫מוטי טקה הערוץ הרשמי (הערוץ הרשמי)‬‎",
+          "defaultAudioLanguage": "iw"
+        },
+        "statistics": {
+          "viewCount": "161037",
+          "likeCount": "1526",
+          "commentCount": "162"
+        }
+      },
+      {
+        "id": "8N-ggF6RVLs",
+        "snippet": {
+          "publishedAt": "2026-12-02T15:00:09Z",
+          "channelId": "UCO4AjeljgqgiowEf2yfvYHg",
+          "title": "Nassif Zeytoun - Hawdi Ouyoun [Official Music Video] (2026) / ناصيف زيتون - هودي عيون",
+          "channelTitle": "Nassif Zeytoun",
+          "defaultAudioLanguage": "ar"
+        },
+        "statistics": {
+          "viewCount": "6770113",
+          "likeCount": "35208",
+          "commentCount": "1414"
+        }
+      }
+    ]
+  },
+  "apple": null,
+  "apple_error": "failed after 3 tries (HTTP 000)"
+}
